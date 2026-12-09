@@ -28,7 +28,7 @@ require (
 	github.com/prometheus/procfs v0.19.0
 	github.com/safchain/ethtool v0.6.2
 	golang.org/x/exp v0.0.0-20250911091902-df9299821621
-	golang.org/x/sys v0.43.0
+	golang.org/x/sys v0.46.0
 	gopkg.in/yaml.v2 v2.4.0
 	howett.net/plist v1.0.1
 )
@@ -54,9 +54,9 @@ require (
 	golang.org/x/crypto v0.50.0 // indirect
 	golang.org/x/net v0.53.0 // indirect
 	golang.org/x/oauth2 v0.31.0 // indirect
-	golang.org/x/sync v0.20.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/text v0.36.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
-replace github.com/prometheus/procfs => github.com/machine424/procfs v0.0.0-20261008100206-9a0de19f6a1f
+replace github.com/prometheus/procfs => github.com/openshift/procfs v0.2.1-0.20261209095509-f5e71dc59e0e
